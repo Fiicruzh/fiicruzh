@@ -57,11 +57,6 @@ new ButtonBuilder()
 .setStyle(ButtonStyle.Secondary),
 
 new ButtonBuilder()
-.setCustomId("gaming_role")
-.setLabel("GAMING 🎮")
-.setStyle(ButtonStyle.Success),
-
-new ButtonBuilder()
 .setCustomId("admin_role")
 .setLabel("ADMIN 👑")
 .setStyle(ButtonStyle.Danger)
@@ -344,16 +339,6 @@ await member.roles.remove(process.env.MAN_ROLE_ID).catch(()=>{});
 await member.roles.add(process.env.WOMAN_ROLE_ID).catch(()=>{});
 
 return interaction.editReply({content:"Role WOMAN 🌸 diberikan"});
-
-}
-
-/* GAMING */
-
-if(interaction.customId === "gaming_role"){
-
-await member.roles.add(process.env.GAMING_ROLE_ID).catch(()=>{});
-
-return interaction.editReply({content:"Role GAMING 🎮 diberikan"});
 
 }
 
